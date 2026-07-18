@@ -1,0 +1,5 @@
+services:
+  db:
+    # Keep the project database separate from a locally installed PostgreSQL.
+    ports: !reset
+      - "5433:5432"

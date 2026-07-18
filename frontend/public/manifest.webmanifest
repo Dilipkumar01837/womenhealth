@@ -1,0 +1,21 @@
+{
+  "name": "NurtureHer",
+  "short_name": "NurtureHer",
+  "description": "AI-powered women’s health companion for PCOS, PPD, caregiving, and wellness support.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF7FA",
+  "theme_color": "#FFF7FA",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
